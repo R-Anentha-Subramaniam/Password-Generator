@@ -1,5 +1,5 @@
 # 🔐 Password / PIN Generator
-
+ 
 A simple and secure **Password and PIN Generator** built with **Python and Tkinter**.
 It allows users to generate strong, customizable passwords or numeric PINs using the `secrets` module for cryptographic security.
 
